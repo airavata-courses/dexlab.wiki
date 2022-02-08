@@ -46,10 +46,16 @@ Gateway: http://localhost:3001/apidocs
 
 ORM: http://localhost:8000/swagger-ui.html
 
-Ingestor: http://localhost:5001/apidocs
+Ingestor: http://localhost:5000/apidocs
 
 # Automated Builds
 
 Automated builds have been configured for each service using **Github Actions**. 
+
+# Release Branches
+
+Ingestor: https://github.com/airavata-courses/dexlab/tree/release_ingestor
+Gateway: https://github.com/airavata-courses/dexlab/tree/release_gateway_services
+ORM: https://github.com/airavata-courses/dexlab/tree/release_ORM
 
 
