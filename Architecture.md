@@ -1,0 +1,1 @@
+![Architecture](https://github.com/airavata-courses/dexlab/raw/main/Architecture_diagarma.jpg)
