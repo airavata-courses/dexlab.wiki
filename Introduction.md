@@ -1,0 +1,3 @@
+Dexlab is a tool that helps researchers study reflectivity patterns for a given date. Researchers can interact with the tool with a web app. The researcher has to input a date and a radar ID (from the available radars on the day). The researcher sees a plot of reflectivity patterns if everything goes right.
+
+![Sample plot](https://github.com/airavata-courses/dexlab/raw/ingestor/ingestor/sample_plot.png)
