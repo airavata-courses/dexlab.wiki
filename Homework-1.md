@@ -36,6 +36,20 @@ Start the services:
 $ docker-compose up
 ```
 
+# Documentation:
 
+Documentation about the respective services can be found in their respective branches.
+
+OpenAPI compliant API docs are served on the following URL. 
+
+Gateway: http://localhost:3001/apidocs
+
+ORM: http://localhost:8000/swagger-ui.html
+
+Ingestor: http://localhost:5001/apidocs
+
+# Automated Builds
+
+Automated builds have been configured for each service using **Github Actions**. 
 
 
