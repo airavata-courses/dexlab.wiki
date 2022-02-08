@@ -1,1 +1,0 @@
-![Napkin Diagram](https://github.com/airavata-courses/dexlab/raw/main/Napkin_Diagram.jpg)
