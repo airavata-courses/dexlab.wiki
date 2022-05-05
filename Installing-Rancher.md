@@ -5,7 +5,6 @@ Log in to the instance where you were assigned a public domain. (public domain o
 Copy the public key from your local machine to authorized keys in your remote machine.
    To find the public key of your machine type in the below command
 
-
 ```cat ~/.ssh/id_rsa.pub
 ```
 Paste the content to the authorized keys file on your remote. (Run this on your remote machine)
