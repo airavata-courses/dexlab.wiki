@@ -1,8 +1,9 @@
 Log in to the instance where you were assigned a public domain. (public domain of the VM)
 
 Setting up SSH:
-Copy the public key from your local machine to authorized keys in your remote machine.
 
+Copy the public key from your local machine to authorized keys in your remote machine.
+```
 To find the public key of your machine type in the below command
 
 cat ~/.ssh/id_rsa.pub
@@ -12,6 +13,7 @@ Paste the content to the authorized keys file on your remote. (Run this on your 
 vi ~/.ssh/authorized_keys
 
 Paste the public key
+```
 Configuring cloudmon
 Download and extract the modified cloudmon code from this file: (Thanks to Isuru)
 
