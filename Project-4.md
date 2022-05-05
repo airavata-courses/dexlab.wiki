@@ -6,3 +6,5 @@
 
 [Volume Partioning](https://github.com/airavata-courses/dexlab/wiki/Volume-Partioning)
 
+[Setting Custos Dev Instance](https://github.com/airavata-courses/dexlab/wiki/Setting-Custos-Dev-Instance)
+
