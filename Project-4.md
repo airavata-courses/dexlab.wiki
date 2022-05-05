@@ -2,6 +2,7 @@
 
 [Seeting Kubernetes Clusters](https://github.com/airavata-courses/dexlab/wiki/Setting-Kubernetes-Clusters)
 
-[Kubernetes Cluster deployment in BareMetal Cluster] (https://github.com/airavata-courses/dexlab/wiki/Kubernetes-Cluster-deployment-in-BareMetal-Cluster)
+[Kubernetes Cluster deployment in BareMetal Cluster](https://github.com/airavata-courses/dexlab/wiki/Kubernetes-Cluster-deployment-in-BareMetal-Cluster)
 
-[Volume Partioning] (https://github.com/airavata-courses/dexlab/wiki/Volume-Partioning)
+[Volume Partioning](https://github.com/airavata-courses/dexlab/wiki/Volume-Partioning)
+
