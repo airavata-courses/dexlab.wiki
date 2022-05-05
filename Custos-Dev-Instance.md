@@ -12,4 +12,4 @@ You will need the following information from the Custos console.<br/>
 	&nbsp;We have referred to the Python NoteBook provided by Isuru which can be found here<br/>
 Change the above-mentioned variables in the code and run each cell to test functioning.<br/>
 We created a python client using FastAPI to create APIs for each functionality provided in the notebook. <br/><br/>
-Next, we created a Load Testing plan on JMeter and tested it for a range of users.<br/>
+Next, we created a Load Testing plan and tested it for a range of users.<br/>
