@@ -1,1 +1,7 @@
-Installing Rancher
+[Installing Rancher](https://github.com/airavata-courses/dexlab/wiki/Installing-Rancher)
+
+[Setting Kubernetes Clusters] (https://github.com/airavata-courses/dexlab/wiki/Setting-Kubernetes-Clusters)
+
+[Kubernetes Cluster deployment in BareMetal Cluster] (https://github.com/airavata-courses/dexlab/wiki/Kubernetes-Cluster-deployment-in-BareMetal-Cluster)
+
+[Volume Partioning] (https://github.com/airavata-courses/dexlab/wiki/Volume-Partioning)
