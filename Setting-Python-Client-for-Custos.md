@@ -1,1 +1,1 @@
-> Clone the repo and checkout custos-release
+> Clone the repo and checkout custos-test
