@@ -5,6 +5,7 @@ Log in to the instance where you were assigned a public domain. (public domain o
 Copy the public key from your local machine to authorized keys in your remote machine.
    To find the public key of your machine type in the below command
 
+
 ```cat ~/.ssh/id_rsa.pub
 ```
 Paste the content to the authorized keys file on your remote. (Run this on your remote machine)
@@ -18,6 +19,8 @@ We took the cloudmon zip from Isuru and can be found here:
 
 ```https://airavata.slack.com/files/U030JR7JXDF/F03CA28HZ6J/cloudman.zip```
 
+<img width="1436" alt="Screenshot 2022-05-05 at 12 15 32 PM" src="https://user-images.githubusercontent.com/26362322/166976784-62a433c2-495b-459c-a3cb-b461c1fb715e.png">
+
 2. Modify the sample.ini file present in the Inventory/sample.ini
 
 Update the agent and controllers to your domain name.
@@ -26,24 +29,8 @@ Update ansible password to passphrase.
 Uncomment the last line and put the path to your public key.
 Below is the file we had after updating all the details.
 
-```
-[controllers]
-js2-153-91.jetstream-cloud.org
+<img width="471" alt="Screenshot 2022-05-05 at 12 57 16 PM" src="https://user-images.githubusercontent.com/26362322/166976870-4f90f70f-f99d-41fb-a4b7-b5579dce9cfc.png">
 
-[agents]
-js2-153-91.jetstream-cloud.org
-
-[rke_cluster:children]
-controllers
-agents
-
-[all:vars]
-ansible_ssh_port=22
-ansible_user='exouser'
-ansible_user_password=''
-ansible_ssh_extra_args='-o StrictHostKeyChecking=no'
-ansible_ssh_private_key_file=/Users/pramodbhakta/.ssh/id_rsa
-```
 
 3. Open a terminal in the cloudman-boot folder. Create a virtual environment and activate it.
 
